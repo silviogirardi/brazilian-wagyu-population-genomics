@@ -1,0 +1,10 @@
+=== C8: SNP & SAMPLE COUNT RECONCILIATION ===
+Raw panels (provided by user):
+- HD (100K) panel: 1,055 samples, 95,256 total SNPs -> 90,832 autosomal SNPs (BTA1-BTA29, ARS-UCD1.2)
+- LD (50K) panel: 613 samples, 43,267 autosomal SNPs
+
+Post-QC / Final analytical panel (artigo_1668.bim / artigo_1602.bim):
+- Total autosomal SNPs retained: 87,475 (3,357 SNPs removed from 90,832 autosomal 100K SNPs)
+- SNPs shared with the 50K panel (snps_no_chip_50k.txt): 42,597 (670 of the 43,267 50K autosomal SNPs were not in the 87,475 post-QC 100K panel)
+- SNPs in the 87,475-SNP panel unique to 100K (imputed in 50K animals): 44,878 (= 87,475 - 42,597)
+- Masked validation SNPs reported in manuscript: 40,085 (must be clarified as the masked validation set evaluated in the 100 reference animals, not "all SNPs unique to 90,832")
